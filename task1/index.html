@@ -9,44 +9,11 @@
   <body>
     <div class="app-container">
       <!-- Sidebar -->
-      <aside
-        class="sidebar"
-        style="
-          width: 260px;
-          background-color: #f7faff;
-          border-right: 1px solid #00000014;
-        "
-      >
-        <div
-          class="brand-header"
-          style="
-            height: 72px;
-            padding: 0 24px;
-            border-bottom: 1px solid #00000014;
-          "
-        >
-          <div
-            class="brand-logo"
-            style="
-              width: 32px;
-              height: 32px;
-              background-color: #0a66ff;
-              border-radius: 6px;
-            "
-          >
-            <div
-              style="
-                width: 20px;
-                height: 20px;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-              "
-            >
-              <iconify-icon
-                icon="lucide:layers"
-                style="font-size: 20px; color: white"
-              ></iconify-icon>
+      <aside class="sidebar">
+        <div class="brand-header">
+          <div class="brand-logo">
+            <div class="brand-logo__wrapper">
+              <iconify-icon class="logo" icon="lucide:layers"></iconify-icon>
             </div>
           </div>
           <span class="brand-name">NexaWork</span>
@@ -202,26 +169,215 @@
       <!-- Main Content -->
       <main class="main-content">
         <!-- Top Bar -->
-        <header
-          class="top-bar"
-          style="
-            height: 72px;
-            background-color: #ffffff;
-            border-bottom: 1px solid #00000014;
-            padding: 0 32px;
-          "
-        >
-          <div
-            class="search-container"
-            style="
-              background-color: #f4f8fc;
-              border: 1px solid #00000014;
-              border-radius: 8px;
-              width: 400px;
-              height: 40px;
-              padding: 0 16px;
-            "
-          >
+
+        <header class="top-bar-mobile">
+          <nav class="mobile-navigation">
+            <div class="brand-header-mobile">
+              <div class="brand-logo">
+                <div class="brand-logo__wrapper">
+                  <iconify-icon
+                    class="logo"
+                    icon="lucide:layers"
+                  ></iconify-icon>
+                </div>
+              </div>
+              <span class="brand-name">NexaWork</span>
+            </div>
+            <div class="header-actions">
+              <button class="action-btn">
+                <div
+                  style="
+                    width: 18px;
+                    height: 18px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                  "
+                >
+                  <iconify-icon
+                    icon="lucide:bell"
+                    style="font-size: 18px; color: inherit"
+                  ></iconify-icon>
+                </div>
+              </button>
+              <div class="user-profile">
+                <img
+                  src="images/profiles/Sarah Jenkins.png"
+                  alt="User"
+                  class="user-avatar"
+                />
+              </div>
+            </div>
+          </nav>
+          <div class="search-container-mobile">
+            <div
+              style="
+                width: 18px;
+                height: 18px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <iconify-icon
+                icon="lucide:search"
+                style="font-size: 18px; color: #6b7280"
+              ></iconify-icon>
+            </div>
+            <input
+              type="text"
+              class="search-input"
+              placeholder="Search employees by name, title, or skills..."
+            />
+          </div>
+          <div class="sidebar-section">
+            <div class="filter-list">
+              <div class="filter-item active">
+                <div class="filter-item-left">
+                  <div
+                    style="
+                      width: 18px;
+                      height: 18px;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                    "
+                  >
+                    <iconify-icon
+                      icon="lucide:users"
+                      style="font-size: 18px; color: inherit"
+                    ></iconify-icon>
+                  </div>
+                  <span>All Employees</span>
+                </div>
+                <span class="filter-count">124</span>
+              </div>
+              <div class="filter-item">
+                <div class="filter-item-left">
+                  <div
+                    style="
+                      width: 18px;
+                      height: 18px;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                    "
+                  >
+                    <iconify-icon
+                      icon="lucide:code"
+                      style="font-size: 18px; color: inherit"
+                    ></iconify-icon>
+                  </div>
+                  <span>Engineering</span>
+                </div>
+                <span class="filter-count">42</span>
+              </div>
+              <div class="filter-item">
+                <div class="filter-item-left">
+                  <div
+                    style="
+                      width: 18px;
+                      height: 18px;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                    "
+                  >
+                    <iconify-icon
+                      icon="lucide:pen-tool"
+                      style="font-size: 18px; color: inherit"
+                    ></iconify-icon>
+                  </div>
+                  <span>Design</span>
+                </div>
+                <span class="filter-count">18</span>
+              </div>
+              <div class="filter-item">
+                <div class="filter-item-left">
+                  <div
+                    style="
+                      width: 18px;
+                      height: 18px;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                    "
+                  >
+                    <iconify-icon
+                      icon="lucide:pie-chart"
+                      style="font-size: 18px; color: inherit"
+                    ></iconify-icon>
+                  </div>
+                  <span>Marketing</span>
+                </div>
+                <span class="filter-count">24</span>
+              </div>
+              <div class="filter-item">
+                <div class="filter-item-left">
+                  <div
+                    style="
+                      width: 18px;
+                      height: 18px;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                    "
+                  >
+                    <iconify-icon
+                      icon="lucide:trending-up"
+                      style="font-size: 18px; color: inherit"
+                    ></iconify-icon>
+                  </div>
+                  <span>Sales</span>
+                </div>
+                <span class="filter-count">28</span>
+              </div>
+              <div class="filter-item">
+                <div class="filter-item-left">
+                  <div
+                    style="
+                      width: 18px;
+                      height: 18px;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                    "
+                  >
+                    <iconify-icon
+                      icon="lucide:briefcase"
+                      style="font-size: 18px; color: inherit"
+                    ></iconify-icon>
+                  </div>
+                  <span>Human Resources</span>
+                </div>
+                <span class="filter-count">6</span>
+              </div>
+              <div class="filter-item">
+                <div class="filter-item-left">
+                  <div
+                    style="
+                      width: 18px;
+                      height: 18px;
+                      display: flex;
+                      align-items: center;
+                      justify-content: center;
+                    "
+                  >
+                    <iconify-icon
+                      icon="lucide:dollar-sign"
+                      style="font-size: 18px; color: inherit"
+                    ></iconify-icon>
+                  </div>
+                  <span>Finance</span>
+                </div>
+                <span class="filter-count">6</span>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <header class="top-bar">
+          <div class="search-container">
             <div
               style="
                 width: 18px;
